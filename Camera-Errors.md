@@ -1,9 +1,3 @@
-Welcome to the SmartRoverProjects_Solutions wiki!
-
-
-
-***
-
 **Camera Errors**
 
 **Error:** picamera.exc.PiCameraMMALError: Failed to enable connection: Out of resources. 
