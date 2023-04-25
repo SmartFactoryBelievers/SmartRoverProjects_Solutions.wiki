@@ -1,6 +1,6 @@
 **Error:** Project 3 will not run.
 
-Steps to solve this error:
+Steps to fix this issue:
 
 * Step 1: Ensure you have replaced the ?? on lines 61 and 62
 * Step 2: Ensure you have uncommented the lines by removing the leading #
