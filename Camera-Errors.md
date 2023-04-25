@@ -1,5 +1,3 @@
-**Camera Errors**
-
 **Error:** picamera.exc.PiCameraMMALError: Failed to enable connection: Out of resources. 
 
 Steps to fix issue:
