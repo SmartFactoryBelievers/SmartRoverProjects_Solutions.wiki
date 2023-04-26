@@ -1,6 +1,10 @@
-**Error:** Camera fails to establish connection.
+**Error:** Errors related to the camera for Projects 8, 9, 10, 11, and 12.
 
 `picamera.exc.PiCameraMMALError: Failed to enable connection: Out of resources. `
+
+You may also see errors alluded to lines of code not present in the project code. This is because the error is occuring within the code of the picamera library, which is imported via the following code in the projects:
+
+`from picamera import PiCamera`
 
 Steps to fix issue:
 
